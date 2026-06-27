@@ -6,7 +6,7 @@ import ManagerDashboard from "./pages/ManagerDashboard";
 import EmployeeDashboard from "./pages/EmployeeDashboard";
 import ProtectedRoute from "./components/ProtectedRoute";
 
-function App() {
+function App() { // Testing Git
   return (
     <BrowserRouter>
       <Routes>
