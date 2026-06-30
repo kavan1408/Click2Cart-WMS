@@ -6,7 +6,7 @@ import ManagerDashboard from "./pages/ManagerDashboard";
 import EmployeeDashboard from "./pages/EmployeeDashboard";
 import ProtectedRoute from "./components/ProtectedRoute";
 
-function App() { // Testing Git
+function App() {
   return (
     <BrowserRouter>
       <Routes>
@@ -43,4 +43,4 @@ function App() { // Testing Git
   );
 }
 
-export default App;// gugugguy
+export default App;
